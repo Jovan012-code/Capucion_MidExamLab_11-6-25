@@ -1,0 +1,152 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap');
+
+:root {
+   --bg-color: #1a1a2e; /* Deep dark background */
+   --card-color: #2e2e4a; /* Slightly lighter card base */
+   --accent-color: #e94560; /* Bold Red/Pink accent */
+   --secondary-color: #537ec5; /* Complementary blue */
+   --text-color: #f0f0f0; /* Light text for high contrast */
+   --error-color: #f7b731; /* Amber/Yellow for error warnings */
+   --success-color: #4CAF50;
+}
+
+body {
+   font-family: 'Montserrat', sans-serif;
+   background-color: var(--bg-color);
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   min-height: 100vh;
+   margin: 0;
+   color: var(--text-color);
+}
+
+.container {
+   background-color: var(--card-color);
+   padding: 40px;
+   border-radius: 10px; /* Sharp but not harsh corners */
+   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5); /* Strong shadow, minimal diffusion */
+   width: 100%;
+   max-width: 380px;
+   border: 1px solid var(--secondary-color); /* Subtle outline */
+}
+
+h2 {
+   text-align: center;
+   color: var(--accent-color);
+   margin-bottom: 30px;
+   border-bottom: 3px solid var(--accent-color);
+   padding-bottom: 10px;
+   text-transform: uppercase;
+   letter-spacing: 2px;
+}
+
+.form-group {
+   margin-bottom: 25px;
+}
+
+label {
+   display: block;
+   margin-bottom: 8px;
+   font-weight: 600;
+   color: var(--text-color);
+}
+
+input {
+   width: 100%;
+   padding: 12px 15px;
+   border: 2px solid var(--secondary-color);
+   border-radius: 5px;
+   box-sizing: border-box;
+   font-size: 16px;
+   color: var(--text-color);
+   background-color: var(--bg-color); /* Input background matching main body */
+   transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input:focus {
+   border-color: var(--accent-color);
+   box-shadow: 0 0 10px rgba(233, 69, 96, 0.7); /* Accent glow on focus */
+   outline: none;
+   background-color: #2a2a40; /* Slightly lighter on focus */
+}
+
+/* Styling for validation states */
+input.invalid {
+   border-color: var(--error-color); /* Bold error color */
+}
+
+input.valid {
+   border-color: var(--success-color);
+}
+
+.error-message {
+   color: var(--error-color);
+   font-size: 13px;
+   margin-top: 5px;
+   display: none; 
+   font-weight: 500;
+}
+
+.error-message.show {
+   display: block;
+}
+
+.btn {
+   width: 100%;
+   background: var(--accent-color);
+   color: white;
+   border: none;
+   padding: 15px;
+   border-radius: 5px;
+   font-size: 18px;
+   font-weight: 700;
+   cursor: pointer;
+   margin-top: 20px;
+   transition: background 0.3s, transform 0.1s;
+   text-transform: uppercase;
+}
+
+.btn:hover {
+   background: var(--secondary-color); /* Hover to the secondary color */
+   box-shadow: 0 5px 15px rgba(83, 126, 197, 0.4);
+}
+
+.btn:active {
+   transform: translateY(2px);
+   box-shadow: none;
+}
+
+/* Success Output Styling */
+.output-container {
+   margin-top: 30px;
+   padding: 20px;
+   border-radius: 8px;
+   background-color: #38385e; /* Distinct background for output */
+   border: 1px solid var(--success-color);
+   box-shadow: 0 0 15px rgba(76, 175, 80, 0.3);
+   display: none; 
+   text-align: center;
+}
+
+.output-container.show {
+   display: block;
+}
+
+.success-message {
+   color: var(--success-color);
+   font-weight: 700;
+   margin-bottom: 10px;
+}
+
+#userDataOutput {
+   color: var(--text-color);
+   font-size: 14px;
+   text-align: left;
+   padding: 0 10px;
+}
+
+#userDataOutput strong {
+   color: var(--accent-color);
+   font-weight: 700;
+}
